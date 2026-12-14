@@ -1,54 +1,89 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Giuliano Graci | Operations &amp; Applied AI Builder</title>
-  <meta name="description" content="Giuliano Graci’s projects in job search, temperature forecasting and shipping document automation. Syosset, NY.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giuliano Graci | Operations &amp; Applied AI</title>
+<meta name="description" content="Giuliano Graci’s work in freight document automation, weather forecast calibration, and job search. Based in Syosset, New York.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <nav aria-label="Profiles">
-      <span>Syosset, NY</span>
-      <a href="https://www.linkedin.com/in/giuliano-graci-06a0a5263/">LinkedIn ↗</a>
-      <a href="https://github.com/giulianograciofficial-design">GitHub ↗</a>
-    </nav>
-    <h1>Giuliano Graci</h1>
-    <p class="role">Operations &amp; Applied AI Builder</p>
-    <p>B.A. at LIU Post (3.89 GPA)<br>M.S. in Generative AI at CUNY SPS · Starting Jan 2027</p>
-    <!-- Replace this aside with a link when the recording is available. -->
-    <aside><span aria-hidden="true">▷</span> 2-minute Loom demo <small>Coming soon</small></aside>
-  </header>
-  <main>
-    <h2>Selected projects</h2>
-    <article>
-      <span class="number" aria-hidden="true">01</span>
-      <div>
-        <h3>Job-Search Assistant</h3>
-        <p>Groups duplicate job listings and uses Claude to score how well each opening fits a candidate’s profile. The candidate decides where to apply.</p>
-        <small>Python · SQL · Claude</small>
-      </div>
-      <a href="https://github.com/giulianograciofficial-design/job-search-assistant-public" aria-label="Job-Search Assistant on GitHub">Code ↗</a>
-    </article>
-    <article>
-      <span class="number" aria-hidden="true">02</span>
-      <div>
-        <h3>Weather Forecast Evaluator</h3>
-        <p>Combines daily temperature forecasts, corrects recurring errors by station and checks the next day’s highs and lows against observations.</p>
-        <small>Python · Multi-model blending · Bias correction · Automated tests</small>
-      </div>
-      <a href="https://github.com/giulianograciofficial-design/weather-forecast-evaluator-public" aria-label="Weather Forecast Evaluator on GitHub">Code ↗</a>
-    </article>
-    <article>
-      <span class="number" aria-hidden="true">03</span>
-      <div>
-        <h3>Automated Shipping Document Filing Workflow</h3>
-        <p>For a Freight Forwarding Company, an LLM classifies shipping documents from Outlook for filing in SharePoint. A person must review every financial figure.</p>
-        <small>Outlook → LLM classification → SharePoint · About $6–$11/month to run</small>
-      </div>
-      <small>Private</small>
-    </article>
-  </main>
-</body>
-</html>
+<div class="wrap" id="top">
+<header>
+<div class="brand">
+<svg viewBox="0 0 64 36" class="mark" aria-hidden="true" fill="none" stroke-width="6.7"><path d="M29 11A14 14 0 1 0 29 25V18H17" stroke="#11223e"/><path d="M60 11A14 14 0 1 0 60 25V18H48" stroke="#164fc0"/></svg>
+<span class="location"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>Syosset, NY</span>
+</div>
+<nav aria-label="Profiles">
+<a href="https://www.linkedin.com/in/giuliano-graci-06a0a5263/">LinkedIn <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a href="https://github.com/giulianograciofficial-design">GitHub <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</nav>
+</header>
+<main>
+<section class="hero" aria-labelledby="name">
+<div class="bio">
+<h1 id="name">Giuliano Graci</h1>
+<p class="role">Operations &amp; Applied AI Builder</p>
+<p class="intro">I build tools that sort shipping documents, check weather forecasts, and help people decide which jobs to pursue.</p>
+<div class="links"><a class="primary" href="#work">View projects <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a><a class="secondary" href="#education">Education</a></div>
+</div>
+<img src="skyline.svg" class="sky" width="720" height="420" style="height:auto" alt="">
+</section>
+<section id="work" aria-labelledby="work-heading">
+<div class="title"><h2 id="work-heading">Selected work</h2></div>
+<div class="grid">
+<article>
+<figure class="freight">
+<img src="freight.jpg" width="1536" height="1024" alt="">
+<figcaption><small>Document routing</small><strong>Outlook<svg viewBox="0 0 30 14" aria-hidden="true"><path d="M0 7h28m-6-6 6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.6"/></svg>Classification<svg viewBox="0 0 30 14" aria-hidden="true"><path d="M0 7h28m-6-6 6 6-6 6" stroke="currentColor" fill="none" stroke-width="1.6"/></svg>SharePoint</strong></figcaption>
+</figure>
+<div class="copy">
+<p class="type">Freight forwarding</p>
+<h3>Shipping Document Filing</h3>
+<p>I designed a workflow that sorts shipping documents from Outlook into SharePoint folders. A person reviews every financial figure.</p>
+<div class="actions">
+<details><summary>How it works</summary><p>A language model identifies each document type and routes the attachment to the corresponding folder. The estimated running cost is $6–$11 per month. The client’s files and implementation stay private.</p></details>
+
+</div>
+</div>
+</article>
+<article>
+<figure class="weather">
+<img src="weather.jpg" width="1536" height="1024" alt="">
+<figcaption><small>Daily high &nbsp; / &nbsp; Test case</small><strong><span>62°F <i>forecast</i></span><span>60°F <i>observed</i></span></strong></figcaption>
+</figure>
+<div class="copy">
+<p class="type">Python &nbsp; / &nbsp; Forecast calibration</p>
+<h3>Weather Forecast Evaluator</h3>
+<p>I built a tool that saves tomorrow’s forecast and checks it against station observations once the day ends. It learns which models tend to run warm or cold at each location.</p>
+<div class="actions">
+<details><summary>How it works</summary><p>The evaluator supports 21 stations and blends up to nine model series. It uses a 45-day window to correct recurring errors. In the example, the forecast high was 2°F too warm. The test suite checks date cutoffs, missing data, and repeat runs.</p></details>
+<a href="https://github.com/giulianograciofficial-design/weather-forecast-evaluator-public" aria-label="Weather Forecast Evaluator on GitHub">GitHub <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</div>
+</div>
+</article>
+<article>
+<figure class="jobs">
+<img src="jobs.jpg" width="1536" height="1024" alt="">
+<figcaption><small>Shortlist &nbsp; / &nbsp; Fictional demo</small><strong><span>Inventory Coordinator</span></strong></figcaption>
+</figure>
+<div class="copy">
+<p class="type">Python &nbsp; / &nbsp; SQL &nbsp; / &nbsp; Claude</p>
+<h3>Job-Search Assistant</h3>
+<p>I built a search tool that catches duplicate listings before Claude scores them against a candidate’s profile. It flags missing qualifications and leaves every application to the candidate.</p>
+<div class="actions">
+<details><summary>How it works</summary><p>SQLite records posting IDs. The assistant also compares company, title, and location to catch repeat listings. In the offline demo, four listings become three recommendations.</p></details>
+<a href="https://github.com/giulianograciofficial-design/job-search-assistant-public" aria-label="Job-Search Assistant on GitHub">GitHub <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="education" id="education"><h2>Education</h2><div>
+<p><b>M.S. in Generative AI · CUNY SPS</b><span>Starting January 2027</span></p>
+<p><b>B.A. · LIU Post</b><span>3.89 GPA</span></p>
+</div></section>
+</main>
+<footer>Giuliano Graci<a href="#top">Back to top ↑</a></footer>
+</div>
+</body></html>
